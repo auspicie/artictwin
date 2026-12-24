@@ -1,0 +1,579 @@
+{
+  "calibration": {
+    "site": "rdb7",
+    "hours": 5.35,
+    "balance": {
+      "entered": 5229,
+      "already_inside_at_start": 71,
+      "left": 5227,
+      "still_inside_at_end": 73
+    },
+    "flow_per_hour": {
+      "E": {
+        "large_rigid": 9.0,
+        "light": 371.8,
+        "lorry_with_trailer": 15.0
+      },
+      "N": {
+        "large_rigid": 3.7,
+        "light": 169.4,
+        "lorry_with_trailer": 1.7
+      },
+      "S": {
+        "large_rigid": 4.7,
+        "light": 185.9,
+        "lorry_with_trailer": 1.5
+      },
+      "W": {
+        "large_rigid": 6.9,
+        "light": 196.4,
+        "lorry_with_trailer": 12.0
+      }
+    },
+    "slip_lane_per_hour": {},
+    "routes": {
+      "E": {
+        "n": 2084,
+        "E": 0.006,
+        "N": 0.196,
+        "S": 0.101,
+        "W": 0.697
+      },
+      "N": {
+        "n": 924,
+        "E": 0.236,
+        "N": 0.003,
+        "S": 0.689,
+        "W": 0.071
+      },
+      "S": {
+        "n": 1019,
+        "E": 0.164,
+        "N": 0.788,
+        "S": 0.002,
+        "W": 0.046
+      },
+      "W": {
+        "n": 1129,
+        "E": 0.886,
+        "N": 0.056,
+        "S": 0.057,
+        "W": 0.002
+      }
+    },
+    "upstream_speed_mps": {
+      "large_rigid": {
+        "n": 118,
+        "mean": 6.92,
+        "p15": 5.2,
+        "median": 6.98,
+        "p85": 8.54
+      },
+      "light": {
+        "n": 4871,
+        "mean": 7.33,
+        "p15": 4.69,
+        "median": 7.37,
+        "p85": 9.89
+      },
+      "lorry_with_trailer": {
+        "n": 134,
+        "mean": 6.54,
+        "p15": 4.81,
+        "median": 6.65,
+        "p85": 7.87
+      }
+    },
+    "entry_speed_mps": {
+      "large_rigid": {
+        "n": 130,
+        "mean": 5.49,
+        "p15": 2.95,
+        "median": 5.87,
+        "p85": 7.33
+      },
+      "light": {
+        "n": 4938,
+        "mean": 6.7,
+        "p15": 4.51,
+        "median": 6.85,
+        "p85": 8.71
+      },
+      "lorry_with_trailer": {
+        "n": 161,
+        "mean": 4.9,
+        "p15": 2.25,
+        "median": 5.3,
+        "p85": 6.68
+      }
+    },
+    "ring_speed_mps": {
+      "large_rigid": {
+        "n": 125,
+        "mean": 6.0,
+        "p15": 5.17,
+        "median": 5.93,
+        "p85": 6.75
+      },
+      "light": {
+        "n": 4873,
+        "mean": 7.49,
+        "p15": 6.36,
+        "median": 7.44,
+        "p85": 8.57
+      },
+      "lorry_with_trailer": {
+        "n": 158,
+        "mean": 5.4,
+        "p15": 4.58,
+        "median": 5.3,
+        "p85": 6.23
+      }
+    },
+    "headway_s": {
+      "large_rigid": {
+        "n": 13,
+        "mean": 3.75,
+        "p15": 2.62,
+        "median": 3.89,
+        "p85": 4.5
+      },
+      "light": {
+        "n": 2505,
+        "mean": 3.01,
+        "p15": 1.98,
+        "median": 2.75,
+        "p85": 4.28
+      },
+      "lorry_with_trailer": {
+        "n": 13,
+        "mean": 4.37,
+        "p15": 3.51,
+        "median": 4.16,
+        "p85": 5.52
+      }
+    },
+    "net_gap_s": {
+      "large_rigid": {
+        "n": 11,
+        "mean": 2.51,
+        "p15": 1.48,
+        "median": 2.41,
+        "p85": 3.4
+      },
+      "light": {
+        "n": 2437,
+        "mean": 2.13,
+        "p15": 1.24,
+        "median": 1.85,
+        "p85": 3.11
+      },
+      "lorry_with_trailer": {
+        "n": 9,
+        "mean": 3.41,
+        "p15": 2.47,
+        "median": 3.42,
+        "p85": 4.17
+      }
+    },
+    "queue_spacing_m": {
+      "light": {
+        "n": 94,
+        "mean": 2.47,
+        "p15": 1.57,
+        "median": 2.32,
+        "p85": 3.27
+      }
+    }
+  },
+  "test": {
+    "site": "rdb7",
+    "hours": 2.37,
+    "balance": {
+      "entered": 2260,
+      "already_inside_at_start": 37,
+      "left": 2265,
+      "still_inside_at_end": 32
+    },
+    "flow_per_hour": {
+      "E": {
+        "large_rigid": 10.1,
+        "light": 358.2,
+        "lorry_with_trailer": 15.2
+      },
+      "N": {
+        "large_rigid": 4.2,
+        "light": 167.3,
+        "lorry_with_trailer": 2.1
+      },
+      "S": {
+        "large_rigid": 2.9,
+        "light": 180.3,
+        "lorry_with_trailer": 1.3
+      },
+      "W": {
+        "large_rigid": 3.8,
+        "light": 191.7,
+        "lorry_with_trailer": 15.2
+      }
+    },
+    "slip_lane_per_hour": {},
+    "routes": {
+      "E": {
+        "n": 893,
+        "E": 0.006,
+        "N": 0.196,
+        "S": 0.095,
+        "W": 0.703
+      },
+      "N": {
+        "n": 408,
+        "E": 0.243,
+        "N": 0.0,
+        "S": 0.681,
+        "W": 0.076
+      },
+      "S": {
+        "n": 434,
+        "E": 0.143,
+        "N": 0.813,
+        "S": 0.0,
+        "W": 0.044
+      },
+      "W": {
+        "n": 493,
+        "E": 0.892,
+        "N": 0.055,
+        "S": 0.053,
+        "W": 0.0
+      }
+    },
+    "upstream_speed_mps": {
+      "large_rigid": {
+        "n": 38,
+        "mean": 6.97,
+        "p15": 5.49,
+        "median": 6.87,
+        "p85": 8.83
+      },
+      "light": {
+        "n": 2075,
+        "mean": 7.44,
+        "p15": 4.72,
+        "median": 7.56,
+        "p85": 10.15
+      },
+      "lorry_with_trailer": {
+        "n": 71,
+        "mean": 6.43,
+        "p15": 4.71,
+        "median": 6.53,
+        "p85": 7.87
+      }
+    },
+    "entry_speed_mps": {
+      "large_rigid": {
+        "n": 50,
+        "mean": 5.23,
+        "p15": 2.7,
+        "median": 5.47,
+        "p85": 7.37
+      },
+      "light": {
+        "n": 2130,
+        "mean": 6.77,
+        "p15": 4.4,
+        "median": 6.95,
+        "p85": 8.95
+      },
+      "lorry_with_trailer": {
+        "n": 80,
+        "mean": 5.09,
+        "p15": 2.81,
+        "median": 5.52,
+        "p85": 6.72
+      }
+    },
+    "ring_speed_mps": {
+      "large_rigid": {
+        "n": 48,
+        "mean": 5.85,
+        "p15": 5.18,
+        "median": 5.74,
+        "p85": 6.27
+      },
+      "light": {
+        "n": 2102,
+        "mean": 7.51,
+        "p15": 6.34,
+        "median": 7.46,
+        "p85": 8.63
+      },
+      "lorry_with_trailer": {
+        "n": 78,
+        "mean": 5.38,
+        "p15": 4.59,
+        "median": 5.29,
+        "p85": 6.06
+      }
+    },
+    "headway_s": {
+      "large_rigid": {
+        "n": 12,
+        "mean": 4.07,
+        "p15": 3.18,
+        "median": 4.12,
+        "p85": 4.83
+      },
+      "light": {
+        "n": 1091,
+        "mean": 3.05,
+        "p15": 1.93,
+        "median": 2.78,
+        "p85": 4.51
+      },
+      "lorry_with_trailer": {
+        "n": 5,
+        "mean": 4.35,
+        "p15": 3.06,
+        "median": 4.8,
+        "p85": 5.49
+      }
+    },
+    "net_gap_s": {
+      "large_rigid": {
+        "n": 10,
+        "mean": 3.13,
+        "p15": 1.97,
+        "median": 3.29,
+        "p85": 4.25
+      },
+      "light": {
+        "n": 1056,
+        "mean": 2.19,
+        "p15": 1.21,
+        "median": 1.91,
+        "p85": 3.41
+      },
+      "lorry_with_trailer": {
+        "n": 3,
+        "mean": 3.16,
+        "p15": 1.92,
+        "median": 2.67,
+        "p85": 4.45
+      }
+    },
+    "queue_spacing_m": {
+      "light": {
+        "n": 40,
+        "mean": 2.6,
+        "p15": 1.84,
+        "median": 2.33,
+        "p85": 3.25
+      }
+    }
+  },
+  "transfer": {
+    "site": "rdb2",
+    "hours": 7.48,
+    "balance": {
+      "entered": 7041,
+      "already_inside_at_start": 95,
+      "left": 7040,
+      "still_inside_at_end": 96
+    },
+    "flow_per_hour": {
+      "NE": {
+        "large_rigid": 5.5,
+        "light": 354.2,
+        "lorry_with_trailer": 11.5
+      },
+      "NW": {
+        "large_rigid": 3.3,
+        "light": 107.8,
+        "lorry_with_trailer": 1.1
+      },
+      "SE": {
+        "large_rigid": 6.7,
+        "light": 286.3,
+        "lorry_with_trailer": 6.1
+      },
+      "SW": {
+        "large_rigid": 3.6,
+        "light": 148.0,
+        "lorry_with_trailer": 6.5
+      }
+    },
+    "slip_lane_per_hour": {
+      "SW to SE": 211.5
+    },
+    "routes": {
+      "NE": {
+        "n": 2733,
+        "NE": 0.001,
+        "NW": 0.012,
+        "SE": 0.746,
+        "SW": 0.24
+      },
+      "NW": {
+        "n": 832,
+        "NE": 0.035,
+        "NW": 0.01,
+        "SE": 0.785,
+        "SW": 0.171
+      },
+      "SE": {
+        "n": 2215,
+        "NE": 0.826,
+        "NW": 0.147,
+        "SE": 0.01,
+        "SW": 0.017
+      },
+      "SW": {
+        "n": 1165,
+        "NE": 0.457,
+        "NW": 0.185,
+        "SE": 0.014,
+        "SW": 0.345
+      }
+    },
+    "upstream_speed_mps": {
+      "large_rigid": {
+        "n": 138,
+        "mean": 6.45,
+        "p15": 4.8,
+        "median": 6.48,
+        "p85": 8.26
+      },
+      "light": {
+        "n": 6667,
+        "mean": 6.83,
+        "p15": 4.34,
+        "median": 7.0,
+        "p85": 9.21
+      },
+      "lorry_with_trailer": {
+        "n": 155,
+        "mean": 6.0,
+        "p15": 4.7,
+        "median": 5.97,
+        "p85": 7.37
+      }
+    },
+    "entry_speed_mps": {
+      "large_rigid": {
+        "n": 143,
+        "mean": 5.03,
+        "p15": 2.36,
+        "median": 5.35,
+        "p85": 7.29
+      },
+      "light": {
+        "n": 6709,
+        "mean": 6.27,
+        "p15": 3.72,
+        "median": 6.47,
+        "p85": 8.47
+      },
+      "lorry_with_trailer": {
+        "n": 189,
+        "mean": 4.12,
+        "p15": 1.74,
+        "median": 4.63,
+        "p85": 6.01
+      }
+    },
+    "ring_speed_mps": {
+      "large_rigid": {
+        "n": 136,
+        "mean": 6.15,
+        "p15": 5.02,
+        "median": 5.81,
+        "p85": 7.53
+      },
+      "light": {
+        "n": 6622,
+        "mean": 7.35,
+        "p15": 6.2,
+        "median": 7.16,
+        "p85": 8.65
+      },
+      "lorry_with_trailer": {
+        "n": 187,
+        "mean": 5.16,
+        "p15": 4.37,
+        "median": 5.04,
+        "p85": 5.94
+      }
+    },
+    "headway_s": {
+      "large_rigid": {
+        "n": 31,
+        "mean": 3.59,
+        "p15": 2.25,
+        "median": 3.43,
+        "p85": 5.28
+      },
+      "light": {
+        "n": 3174,
+        "mean": 3.23,
+        "p15": 2.03,
+        "median": 2.99,
+        "p85": 4.68
+      },
+      "lorry_with_trailer": {
+        "n": 8,
+        "mean": 4.77,
+        "p15": 3.42,
+        "median": 5.11,
+        "p85": 5.46
+      }
+    },
+    "net_gap_s": {
+      "large_rigid": {
+        "n": 31,
+        "mean": 2.7,
+        "p15": 1.42,
+        "median": 2.4,
+        "p85": 4.29
+      },
+      "light": {
+        "n": 3116,
+        "mean": 2.31,
+        "p15": 1.24,
+        "median": 2.01,
+        "p85": 3.61
+      },
+      "lorry_with_trailer": {
+        "n": 5,
+        "mean": 3.11,
+        "p15": 1.97,
+        "median": 3.38,
+        "p85": 4.07
+      }
+    },
+    "queue_spacing_m": {
+      "large_rigid": {
+        "n": 3,
+        "mean": 2.04,
+        "p15": 1.85,
+        "median": 2.01,
+        "p85": 2.23
+      },
+      "light": {
+        "n": 190,
+        "mean": 2.43,
+        "p15": 1.4,
+        "median": 2.13,
+        "p85": 3.46
+      },
+      "lorry_with_trailer": {
+        "n": 1,
+        "mean": 3.1,
+        "p15": 3.1,
+        "median": 3.1,
+        "p85": 3.1
+      }
+    }
+  }
+}

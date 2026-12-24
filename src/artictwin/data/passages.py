@@ -16,6 +16,7 @@ from artictwin.data.paths import INTERIM
 
 ARM_TOLERANCE_DEG = 25.0
 OWN_ARM_DEG = 45.0  # an entering vehicle passing its own conflict point is not circulating traffic yet
+UPSTREAM_M = 10.0  # further out, many lorries are not in view yet
 AT_LINE_M = 5.0  # a vehicle has arrived once its front is this close to the give-way line
 BYPASS_MIN_TURN_DEG = 30.0
 BYPASS_CLEARANCE_M = 10.0
@@ -38,6 +39,7 @@ def describe_track(t, x, y, heading, speed, length, site: Roundabout) -> tuple[d
     dx, dy = x - site.centre[0], y - site.centre[1]
     fx, fy = dx + np.cos(heading) * length / 2, dy + np.sin(heading) * length / 2
     r, front_r = np.hypot(dx, dy), np.hypot(fx, fy)
+    rear_r = np.hypot(2 * dx - fx, 2 * dy - fy)
     angle = np.degrees(np.unwrap(np.arctan2(fy, fx)))
     row = {"start_s": float(t[0]), "end_s": float(t[-1])}
 
@@ -52,10 +54,19 @@ def describe_track(t, x, y, heading, speed, length, site: Roundabout) -> tuple[d
         row["entry_s"] = crossing_time(t, front_r, first, radius)
         row["entry_arm"] = nearest_arm(angle[first], {a.name: a.entry_deg for a in site.arms})
         row["entry_speed_mps"] = float(speed[first])
+        upstream = radius + UPSTREAM_M
+        for part, distance in (("front", front_r), ("rear", rear_r)):
+            i = int(np.argmax(distance < upstream))
+            if i > 0:
+                row[f"upstream_{part}_s"] = crossing_time(t, distance, i, upstream)
+                if part == "front":
+                    row["upstream_speed_mps"] = float(speed[i])
         arrived = int(np.argmax(front_r < radius + AT_LINE_M))
         row["arrive_s"] = float(t[arrived])
         row["min_speed_at_line_mps"] = float(speed[arrived : first + 1].min())
     centre_inside = np.flatnonzero(r < radius)
+    if len(centre_inside):
+        row["ring_speed_mps"] = float(np.median(speed[centre_inside]))
     left = len(centre_inside) > 0 and r[-1] >= radius
     if left:
         last = int(centre_inside[-1]) + 1
