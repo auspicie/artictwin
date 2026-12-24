@@ -1,0 +1,186 @@
+{
+  "calibration": {
+    "light": {
+      "vehicles": 4930,
+      "drivers": 1760,
+      "drivers_who_rejected": 237,
+      "rejected_gaps": 425,
+      "reliable": true,
+      "inconsistent_percent": 0.4,
+      "critical_gap_mean_s": 3.86,
+      "critical_gap_sd_s": 0.85,
+      "critical_gap_95_interval_s": [
+        3.7,
+        4.05
+      ],
+      "follow_up_n": 414,
+      "follow_up_median_s": 1.92
+    },
+    "large_rigid": {
+      "vehicles": 129,
+      "drivers": 83,
+      "drivers_who_rejected": 9,
+      "rejected_gaps": 18,
+      "reliable": false,
+      "inconsistent_percent": 0.0,
+      "critical_gap_mean_s": 4.24,
+      "critical_gap_sd_s": 0.05,
+      "critical_gap_95_interval_s": [
+        3.25,
+        4.73
+      ],
+      "follow_up_n": 0,
+      "follow_up_median_s": null
+    },
+    "lorry_with_trailer": {
+      "vehicles": 161,
+      "drivers": 108,
+      "drivers_who_rejected": 12,
+      "rejected_gaps": 19,
+      "reliable": false,
+      "inconsistent_percent": 0.0,
+      "critical_gap_mean_s": 5.33,
+      "critical_gap_sd_s": 0.01,
+      "critical_gap_95_interval_s": [
+        4.83,
+        5.93
+      ],
+      "follow_up_n": 1,
+      "follow_up_median_s": 2.8
+    },
+    "all_long_vehicles": {
+      "vehicles": 290,
+      "drivers": 191,
+      "drivers_who_rejected": 21,
+      "rejected_gaps": 37,
+      "reliable": false,
+      "inconsistent_percent": 0.0,
+      "critical_gap_mean_s": 5.01,
+      "critical_gap_sd_s": 0.31,
+      "critical_gap_95_interval_s": [
+        4.66,
+        5.44
+      ],
+      "follow_up_n": 1,
+      "follow_up_median_s": 2.8
+    }
+  },
+  "test": {
+    "light": {
+      "vehicles": 2128,
+      "drivers": 780,
+      "drivers_who_rejected": 109,
+      "rejected_gaps": 202,
+      "reliable": true,
+      "inconsistent_percent": 2.8,
+      "critical_gap_mean_s": 3.87,
+      "critical_gap_sd_s": 0.95,
+      "critical_gap_95_interval_s": [
+        3.63,
+        4.14
+      ],
+      "follow_up_n": 172,
+      "follow_up_median_s": 1.96
+    },
+    "large_rigid": {
+      "vehicles": 49,
+      "drivers": 29,
+      "drivers_who_rejected": 3,
+      "rejected_gaps": 5,
+      "reliable": false,
+      "follow_up_n": 2,
+      "follow_up_median_s": 3.33
+    },
+    "lorry_with_trailer": {
+      "vehicles": 79,
+      "drivers": 58,
+      "drivers_who_rejected": 2,
+      "rejected_gaps": 3,
+      "reliable": false,
+      "follow_up_n": 0,
+      "follow_up_median_s": null
+    },
+    "all_long_vehicles": {
+      "vehicles": 128,
+      "drivers": 87,
+      "drivers_who_rejected": 5,
+      "rejected_gaps": 8,
+      "reliable": false,
+      "inconsistent_percent": 0.0,
+      "critical_gap_mean_s": 4.62,
+      "critical_gap_sd_s": 0.06,
+      "critical_gap_95_interval_s": [
+        3.53,
+        6.0
+      ],
+      "follow_up_n": 2,
+      "follow_up_median_s": 3.33
+    }
+  },
+  "transfer": {
+    "light": {
+      "vehicles": 6704,
+      "drivers": 2434,
+      "drivers_who_rejected": 412,
+      "rejected_gaps": 777,
+      "reliable": true,
+      "inconsistent_percent": 1.7,
+      "critical_gap_mean_s": 3.93,
+      "critical_gap_sd_s": 0.83,
+      "critical_gap_95_interval_s": [
+        3.81,
+        4.09
+      ],
+      "follow_up_n": 628,
+      "follow_up_median_s": 2.09
+    },
+    "large_rigid": {
+      "vehicles": 143,
+      "drivers": 69,
+      "drivers_who_rejected": 18,
+      "rejected_gaps": 32,
+      "reliable": false,
+      "inconsistent_percent": 0.0,
+      "critical_gap_mean_s": 4.66,
+      "critical_gap_sd_s": 0.02,
+      "critical_gap_95_interval_s": [
+        4.2,
+        4.89
+      ],
+      "follow_up_n": 7,
+      "follow_up_median_s": 2.91
+    },
+    "lorry_with_trailer": {
+      "vehicles": 189,
+      "drivers": 126,
+      "drivers_who_rejected": 21,
+      "rejected_gaps": 43,
+      "reliable": false,
+      "inconsistent_percent": 0.0,
+      "critical_gap_mean_s": 6.63,
+      "critical_gap_sd_s": 0.8,
+      "critical_gap_95_interval_s": [
+        5.39,
+        7.59
+      ],
+      "follow_up_n": 2,
+      "follow_up_median_s": 5.67
+    },
+    "all_long_vehicles": {
+      "vehicles": 332,
+      "drivers": 195,
+      "drivers_who_rejected": 39,
+      "rejected_gaps": 75,
+      "reliable": true,
+      "inconsistent_percent": 0.0,
+      "critical_gap_mean_s": 5.41,
+      "critical_gap_sd_s": 1.02,
+      "critical_gap_95_interval_s": [
+        4.99,
+        5.92
+      ],
+      "follow_up_n": 9,
+      "follow_up_median_s": 3.27
+    }
+  }
+}

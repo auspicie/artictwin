@@ -84,9 +84,11 @@ def describe_track(t, x, y, heading, speed, length, site: Roundabout) -> tuple[d
     for arm in site.arms:
         turns = np.floor((angle - arm.merge_deg) / 360)
         for i in np.flatnonzero((np.diff(turns) == 1) & inside[1:] & inside[:-1]) + 1:
-            if first > 0 and angle[i] - angle[first] < OWN_ARM_DEG:
-                continue
             level = arm.merge_deg + 360 * turns[i]
+            if first > 0 and angle[i] - angle[first] < OWN_ARM_DEG:
+                if arm.name == row["entry_arm"]:
+                    row["merge_s"] = crossing_time(t, angle, i, level)
+                continue
             passes.append(
                 {
                     "arm": arm.name,
