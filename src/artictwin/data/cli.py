@@ -3,11 +3,12 @@
 import argparse
 from collections.abc import Callable
 
-from artictwin.data import download, load
+from artictwin.data import clean, download, load
 
 STEPS: dict[str, tuple[str, Callable[[], None]]] = {
     "download": ("download and verify openDD", download.run),
     "load": ("convert openDD to tidy tables", load.run),
+    "clean": ("remove false trailers and group vehicles", clean.run),
 }
 
 
