@@ -16,6 +16,22 @@ Multi-agent simulation of articulated lorries at roundabouts, using SUMO, PyTorc
 | 4-5 | Multi-agent reinforcement learning and experiments | Planned |
 | 6 | Digital twin prototype driven by replayed data | Planned |
 
+## Install
+
+You need [uv](https://docs.astral.sh/uv/). It installs the right Python version and the exact package versions in `uv.lock`.
+
+```
+uv sync
+```
+
+Check that it works:
+
+```
+uv run pytest
+```
+
+If your terminal cannot find `uv`, use `python -m uv` instead.
+
 ## Licence
 
 The code is released under the [MIT Licence](LICENSE). The traffic data has its own licence and is not included in this repository.

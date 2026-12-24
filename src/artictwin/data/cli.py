@@ -1,0 +1,19 @@
+"""Command line entry point for the Phase 1 data pipeline."""
+
+import argparse
+from collections.abc import Callable
+
+STEPS: dict[str, tuple[str, Callable[[], None]]] = {}
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(prog="artictwin-data", description=__doc__)
+    commands = parser.add_subparsers(dest="step", required=True)
+    commands.add_parser("all", help="run every step in order")
+    for name, (text, _) in STEPS.items():
+        commands.add_parser(name, help=text)
+    step = parser.parse_args(argv).step
+    for name in STEPS if step == "all" else [step]:
+        print(f"== {name}")
+        STEPS[name][1]()
+    return 0
