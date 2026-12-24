@@ -1,0 +1,32 @@
+# Data: openDD is CC BY-ND 4.0, so neither the raw data nor cleaned copies may be published
+/data/
+*.sqlite
+*.parquet
+*.zip
+
+# Private documents must never enter this public repository
+*.doc
+*.docx
+*.pdf
+~$*
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+/dist/
+/build/
+
+# Editors and systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
