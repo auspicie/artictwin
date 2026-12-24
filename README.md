@@ -32,6 +32,18 @@ uv run pytest
 
 If your terminal cannot find `uv`, use `python -m uv` instead.
 
+## Data
+
+Download the data (about 0.3 GB) into `data/raw/`, which git ignores:
+
+```
+uv run artictwin-data download
+```
+
+This project uses [openDD](https://l3pilot.eu/data/opendd.html), a drone dataset of seven German roundabouts, under the [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/) licence. Neither the data nor cleaned copies of it are published here.
+
+> A. Breuer, J.-A. Termöhlen, S. Homoceanu and T. Fingscheidt, "openDD: A Large-Scale Roundabout Drone Dataset", Proceedings of the International Conference on Intelligent Transportation Systems (ITSC), 2020. [arXiv:2007.08463](https://arxiv.org/abs/2007.08463)
+
 ## Licence
 
 The code is released under the [MIT Licence](LICENSE). The traffic data has its own licence and is not included in this repository.

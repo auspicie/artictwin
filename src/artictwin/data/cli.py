@@ -3,7 +3,11 @@
 import argparse
 from collections.abc import Callable
 
-STEPS: dict[str, tuple[str, Callable[[], None]]] = {}
+from artictwin.data import download
+
+STEPS: dict[str, tuple[str, Callable[[], None]]] = {
+    "download": ("download and verify openDD", download.run),
+}
 
 
 def main(argv: list[str] | None = None) -> int:
