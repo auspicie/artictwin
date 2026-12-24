@@ -3,7 +3,7 @@
 import argparse
 from collections.abc import Callable
 
-from artictwin.data import clean, download, figures, load, motion, split
+from artictwin.data import clean, download, figures, load, motion, passages, split
 
 STEPS: dict[str, tuple[str, Callable[[], None]]] = {
     "download": ("download and verify openDD", download.run),
@@ -11,6 +11,7 @@ STEPS: dict[str, tuple[str, Callable[[], None]]] = {
     "clean": ("remove false trailers and group vehicles", clean.run),
     "motion": ("check movement and exclude faulty tracks", motion.run),
     "split": ("verify the locked data split", split.run),
+    "passages": ("find entries, exits and conflicts", passages.run),
     "figures": ("draw the report charts", figures.run),
 }
 
