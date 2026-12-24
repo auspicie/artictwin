@@ -1,0 +1,5 @@
+# Number of recordings expected in each openDD v3 trajectory database
+rdb7:
+  recordings: 57
+rdb2:
+  recordings: 56
