@@ -31,7 +31,7 @@ To answer it, the project will:
 3. add a model of how a lorry and its trailer move
 4. train several lorries together with reinforcement learning, varying how much each one values other drivers' outcomes
 
-**What works today:** steps 1 and 2. The project measures real driver behaviour, and simulates it in SUMO with drivers tuned to match. The lorry model and reinforcement learning are not built yet.
+**What works today:** steps 1 to 3. The project measures real driver behaviour, simulates it in SUMO with tuned drivers, and provides a planar tractor-semitrailer model. Reinforcement learning and the digital twin are not built yet.
 
 <details>
 <summary>Contents</summary>
@@ -57,7 +57,7 @@ To answer it, the project will:
 |:-:|---|---|
 | 1 | Clean real roundabout data and measure driver behaviour | Built, in review |
 | 2 | SUMO roundabout with drivers calibrated on that data | Built, in review |
-| 3 | Articulated lorry model | In progress |
+| 3 | Articulated lorry model | Built |
 | 4-5 | Multi-agent reinforcement learning and experiments | Planned |
 | 6 | Digital twin prototype driven by replayed data | Planned |
 
@@ -86,6 +86,15 @@ The second roundabout was simulated without retuning, and the match there is cle
 ![Real and simulated entry times](docs/figures/entry_times.png)
 
 The [data quality report](docs/data_quality.md) and [validation report](docs/validation.md) explain these results and how far each can be trusted.
+
+**The tractor-semitrailer model is available.** It uses low-speed kinematic equations and can calculate a tractor radius, trailer lag and a swept-body envelope. It does not model tyre slip or certify a real vehicle.
+
+```shell
+uv run artictwin-vehicle report --steering 20
+uv run artictwin-vehicle demo --steering 20 --output vehicle_demo.png
+```
+
+At 20 degrees of steering, the tractor rear-axle radius is about 10.44 m in the kinematic model. The semitrailer is not validated against openDD trailer positions.
 
 ## Getting started
 
@@ -151,6 +160,7 @@ You do not need to calibrate: the tuned settings are already in the repository.
 |---|---|
 | [`docs/data_quality.md`](docs/data_quality.md) | What the real data shows. Start here |
 | [`docs/validation.md`](docs/validation.md) | How well the simulation matches it |
+| [`docs/vehicle_model.md`](docs/vehicle_model.md) | Equations, assumptions and validation of the lorry model |
 | [`results/`](results) | Every measurement, as JSON |
 | [`docs/figures/`](docs/figures) | Charts |
 | `data/` | Downloaded and cleaned data. Stays on your computer and is ignored by git |
@@ -232,7 +242,7 @@ artictwin/
 ├── src/artictwin/
 │   ├── data/            Phase 1: the data pipeline
 │   ├── sim/             Phase 2: SUMO simulation
-│   ├── vehicle/         Phase 3: lorry model (empty for now)
+│   ├── vehicle/         Phase 3: kinematic lorry and trailer model
 │   ├── marl/            Phases 4-5: reinforcement learning (empty for now)
 │   ├── metrics/         Phase 5: safety and efficiency measures (empty for now)
 │   └── twin/            Phase 6: digital twin prototype (empty for now)
