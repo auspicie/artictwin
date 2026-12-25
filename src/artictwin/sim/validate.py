@@ -63,6 +63,16 @@ def judge(real: dict[str, float], runs: list[dict[str, float]], marks: dict) -> 
     return checks
 
 
+def report_only(real: float, values: list[float]) -> dict:
+    """A measure without a pass mark. Some runs have too few waiting lorries to estimate a critical gap."""
+    known = [v for v in values if not np.isnan(v)]
+    return {
+        "real": round(real, 3),
+        "simulated": round(float(np.mean(known)), 3) if known else None,
+        "runs_with_enough_data": len(known),
+    }
+
+
 def run() -> None:
     rule = rules()
     results = {}
@@ -71,13 +81,7 @@ def run() -> None:
             site = site_of(group)
             real = real_behaviour(site, recordings)
             runs = list(pool.map(one_run, [group] * len(rule["seeds"]), rule["seeds"]))
-            others = {
-                k: {
-                    "real": round(real[k], 3),
-                    "simulated": round(float(np.mean([r[k] for r in runs])), 3),
-                }
-                for k in rule["also_reported"]
-            }
+            others = {k: report_only(real[k], [r[k] for r in runs]) for k in rule["also_reported"]}
             results[group] = {
                 "site": site,
                 "used_for_calibration": group == "calibration",

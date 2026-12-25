@@ -1,0 +1,490 @@
+{
+  "calibration": {
+    "site": "rdb7",
+    "used_for_calibration": true,
+    "vehicles": {
+      "simulated": 5229,
+      "exit_assumed": 73,
+      "left_out": {
+        "began_inside": 71,
+        "incomplete": 46,
+        "bypass": 2
+      }
+    },
+    "checks": {
+      "flow_E": {
+        "real": 395.738,
+        "simulated": 395.327,
+        "lowest_seed": 394.99,
+        "highest_seed": 395.551,
+        "miss": -0.001,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "flow_N": {
+        "real": 174.865,
+        "simulated": 174.809,
+        "lowest_seed": 174.678,
+        "highest_seed": 174.865,
+        "miss": -0.0,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "flow_S": {
+        "real": 192.071,
+        "simulated": 192.015,
+        "lowest_seed": 191.884,
+        "highest_seed": 192.071,
+        "miss": -0.0,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "flow_W": {
+        "real": 215.262,
+        "simulated": 215.0,
+        "lowest_seed": 214.701,
+        "highest_seed": 215.262,
+        "miss": -0.001,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "upstream_speed_light": {
+        "real": 7.328,
+        "simulated": 7.462,
+        "lowest_seed": 7.434,
+        "highest_seed": 7.507,
+        "miss": 0.018,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "upstream_speed_long": {
+        "real": 6.719,
+        "simulated": 6.46,
+        "lowest_seed": 6.375,
+        "highest_seed": 6.603,
+        "miss": -0.039,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "ring_speed_light": {
+        "real": 7.495,
+        "simulated": 7.656,
+        "lowest_seed": 7.624,
+        "highest_seed": 7.707,
+        "miss": 0.022,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "ring_speed_long": {
+        "real": 5.662,
+        "simulated": 5.894,
+        "lowest_seed": 5.827,
+        "highest_seed": 5.981,
+        "miss": 0.041,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "critical_gap_light": {
+        "real": 3.856,
+        "simulated": 3.854,
+        "lowest_seed": 3.791,
+        "highest_seed": 3.908,
+        "miss": -0.002,
+        "limit": 0.5,
+        "unit": "seconds",
+        "passed": true
+      },
+      "entry_time_light": {
+        "real": 3.208,
+        "simulated": 3.172,
+        "lowest_seed": 3.152,
+        "highest_seed": 3.194,
+        "miss": -0.011,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      }
+    },
+    "also_reported": {
+      "entry_speed_light": {
+        "real": 6.7,
+        "simulated": 6.832,
+        "runs_with_enough_data": 10
+      },
+      "entry_speed_long": {
+        "real": 5.162,
+        "simulated": 5.191,
+        "runs_with_enough_data": 10
+      },
+      "critical_gap_long": {
+        "real": 5.005,
+        "simulated": 5.514,
+        "runs_with_enough_data": 10
+      },
+      "entry_time_long": {
+        "real": 3.961,
+        "simulated": 4.124,
+        "runs_with_enough_data": 10
+      },
+      "stopped_share_light": {
+        "real": 0.055,
+        "simulated": 0.1,
+        "runs_with_enough_data": 10
+      },
+      "headway_light": {
+        "real": 2.745,
+        "simulated": 2.78,
+        "runs_with_enough_data": 10
+      },
+      "follow_up_light": {
+        "real": 1.915,
+        "simulated": 1.98,
+        "runs_with_enough_data": 10
+      },
+      "accepted_gap_median_light": {
+        "real": 20.81,
+        "simulated": 19.909,
+        "runs_with_enough_data": 10
+      }
+    },
+    "safety_per_run": {
+      "collisions": 0.0,
+      "emergency_braking": 3.1,
+      "not_inserted": 0.0,
+      "held_back_by_queue": 119.3
+    }
+  },
+  "test": {
+    "site": "rdb7",
+    "used_for_calibration": false,
+    "vehicles": {
+      "simulated": 2260,
+      "exit_assumed": 32,
+      "left_out": {
+        "began_inside": 37,
+        "incomplete": 23
+      }
+    },
+    "checks": {
+      "flow_E": {
+        "real": 383.437,
+        "simulated": 381.668,
+        "lowest_seed": 381.331,
+        "highest_seed": 382.173,
+        "miss": -0.005,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "flow_N": {
+        "real": 173.6,
+        "simulated": 172.968,
+        "lowest_seed": 172.336,
+        "highest_seed": 173.6,
+        "miss": -0.004,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "flow_S": {
+        "real": 184.556,
+        "simulated": 184.556,
+        "lowest_seed": 184.556,
+        "highest_seed": 184.556,
+        "miss": 0.0,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "flow_W": {
+        "real": 210.68,
+        "simulated": 210.343,
+        "lowest_seed": 209.837,
+        "highest_seed": 210.68,
+        "miss": -0.002,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "upstream_speed_light": {
+        "real": 7.438,
+        "simulated": 7.449,
+        "lowest_seed": 7.39,
+        "highest_seed": 7.531,
+        "miss": 0.002,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "upstream_speed_long": {
+        "real": 6.618,
+        "simulated": 6.349,
+        "lowest_seed": 6.111,
+        "highest_seed": 6.572,
+        "miss": -0.041,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "ring_speed_light": {
+        "real": 7.508,
+        "simulated": 7.643,
+        "lowest_seed": 7.561,
+        "highest_seed": 7.69,
+        "miss": 0.018,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "ring_speed_long": {
+        "real": 5.561,
+        "simulated": 5.826,
+        "lowest_seed": 5.676,
+        "highest_seed": 6.039,
+        "miss": 0.048,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "critical_gap_light": {
+        "real": 3.869,
+        "simulated": 3.857,
+        "lowest_seed": 3.768,
+        "highest_seed": 3.948,
+        "miss": -0.012,
+        "limit": 0.5,
+        "unit": "seconds",
+        "passed": true
+      },
+      "entry_time_light": {
+        "real": 3.228,
+        "simulated": 3.222,
+        "lowest_seed": 3.131,
+        "highest_seed": 3.268,
+        "miss": -0.002,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      }
+    },
+    "also_reported": {
+      "entry_speed_light": {
+        "real": 6.768,
+        "simulated": 6.788,
+        "runs_with_enough_data": 10
+      },
+      "entry_speed_long": {
+        "real": 5.146,
+        "simulated": 5.118,
+        "runs_with_enough_data": 10
+      },
+      "critical_gap_long": {
+        "real": 4.615,
+        "simulated": 5.743,
+        "runs_with_enough_data": 5
+      },
+      "entry_time_long": {
+        "real": 4.043,
+        "simulated": 3.997,
+        "runs_with_enough_data": 10
+      },
+      "stopped_share_light": {
+        "real": 0.054,
+        "simulated": 0.105,
+        "runs_with_enough_data": 10
+      },
+      "headway_light": {
+        "real": 2.778,
+        "simulated": 2.871,
+        "runs_with_enough_data": 10
+      },
+      "follow_up_light": {
+        "real": 1.956,
+        "simulated": 1.963,
+        "runs_with_enough_data": 10
+      },
+      "accepted_gap_median_light": {
+        "real": 21.256,
+        "simulated": 20.794,
+        "runs_with_enough_data": 10
+      }
+    },
+    "safety_per_run": {
+      "collisions": 0.0,
+      "emergency_braking": 2.5,
+      "not_inserted": 0.0,
+      "held_back_by_queue": 30.7
+    }
+  },
+  "transfer": {
+    "site": "rdb2",
+    "used_for_calibration": false,
+    "vehicles": {
+      "simulated": 7041,
+      "exit_assumed": 96,
+      "left_out": {
+        "bypass": 1584,
+        "incomplete": 136,
+        "began_inside": 95
+      }
+    },
+    "checks": {
+      "flow_NE": {
+        "real": 371.178,
+        "simulated": 371.111,
+        "lowest_seed": 371.044,
+        "highest_seed": 371.178,
+        "miss": -0.0,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "flow_NW": {
+        "real": 112.235,
+        "simulated": 112.155,
+        "lowest_seed": 111.968,
+        "highest_seed": 112.235,
+        "miss": -0.001,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "flow_SE": {
+        "real": 299.16,
+        "simulated": 298.8,
+        "lowest_seed": 298.492,
+        "highest_seed": 299.16,
+        "miss": -0.001,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "flow_SW": {
+        "real": 158.198,
+        "simulated": 157.918,
+        "lowest_seed": 157.664,
+        "highest_seed": 158.065,
+        "miss": -0.002,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "upstream_speed_light": {
+        "real": 6.832,
+        "simulated": 7.673,
+        "lowest_seed": 7.645,
+        "highest_seed": 7.712,
+        "miss": 0.123,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "upstream_speed_long": {
+        "real": 6.207,
+        "simulated": 6.422,
+        "lowest_seed": 6.325,
+        "highest_seed": 6.524,
+        "miss": 0.035,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "ring_speed_light": {
+        "real": 7.346,
+        "simulated": 7.687,
+        "lowest_seed": 7.669,
+        "highest_seed": 7.707,
+        "miss": 0.046,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "ring_speed_long": {
+        "real": 5.579,
+        "simulated": 5.91,
+        "lowest_seed": 5.856,
+        "highest_seed": 6.01,
+        "miss": 0.059,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      },
+      "critical_gap_light": {
+        "real": 3.93,
+        "simulated": 3.858,
+        "lowest_seed": 3.791,
+        "highest_seed": 3.929,
+        "miss": -0.072,
+        "limit": 0.5,
+        "unit": "seconds",
+        "passed": true
+      },
+      "entry_time_light": {
+        "real": 3.419,
+        "simulated": 3.001,
+        "lowest_seed": 2.967,
+        "highest_seed": 3.031,
+        "miss": -0.122,
+        "limit": 0.15,
+        "unit": "relative",
+        "passed": true
+      }
+    },
+    "also_reported": {
+      "entry_speed_light": {
+        "real": 6.266,
+        "simulated": 6.937,
+        "runs_with_enough_data": 10
+      },
+      "entry_speed_long": {
+        "real": 4.512,
+        "simulated": 5.1,
+        "runs_with_enough_data": 10
+      },
+      "critical_gap_long": {
+        "real": 5.415,
+        "simulated": 5.303,
+        "runs_with_enough_data": 10
+      },
+      "entry_time_long": {
+        "real": 4.731,
+        "simulated": 4.383,
+        "runs_with_enough_data": 10
+      },
+      "stopped_share_light": {
+        "real": 0.073,
+        "simulated": 0.107,
+        "runs_with_enough_data": 10
+      },
+      "headway_light": {
+        "real": 2.99,
+        "simulated": 3.055,
+        "runs_with_enough_data": 10
+      },
+      "follow_up_light": {
+        "real": 2.092,
+        "simulated": 2.038,
+        "runs_with_enough_data": 10
+      },
+      "accepted_gap_median_light": {
+        "real": 18.092,
+        "simulated": 16.647,
+        "runs_with_enough_data": 10
+      }
+    },
+    "safety_per_run": {
+      "collisions": 0.0,
+      "emergency_braking": 5.8,
+      "not_inserted": 0.0,
+      "held_back_by_queue": 82.1
+    }
+  }
+}
