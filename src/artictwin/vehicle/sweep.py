@@ -3,7 +3,7 @@
 import math
 from dataclasses import dataclass
 
-from .geometry import Box2D, Point2D, RectangleSpec, boxes_overlap, rectangle_around
+from .geometry import Box2D, Point2D, RectangleSpec, rectangle_around
 from .kinematics import (
     TractorTrailerConfig,
     TractorTrailerState,
@@ -101,7 +101,6 @@ def swept_envelope(points: list[SweepPoint]) -> SweptEnvelope:
     overlap = False
     for point in points:
         angles.append(abs(point.state.trailer_heading_rad - point.state.tractor_heading_rad))
-        overlap = overlap or boxes_overlap(point.tractor_box, point.trailer_box)
         for box in (point.tractor_box, point.trailer_box):
             radii.extend(
                 math.hypot(p.x_m - points[0].state.x_m, p.y_m - points[0].state.y_m) for p in box.corners_m
