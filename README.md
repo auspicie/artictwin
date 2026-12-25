@@ -307,7 +307,7 @@ The planned approach to considerate driving builds on Social Value Orientation, 
 
 ## Contributing
 
-This is a personal research project by [Samsudeen Alabi Bankole](https://github.com/auspicie). Questions, bug reports and suggestions are welcome: please [open an issue](https://github.com/auspicie/artictwin/issues).
+This is a personal research project by [Samsudeen Bankole](https://github.com/auspicie). Questions, bug reports and suggestions are welcome: please [open an issue](https://github.com/auspicie/artictwin/issues).
 
 ## Licence
 
