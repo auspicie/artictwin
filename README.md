@@ -57,7 +57,7 @@ To answer it, the project will:
 |:-:|---|---|
 | 1 | Clean real roundabout data and measure driver behaviour | Built, in review |
 | 2 | SUMO roundabout with drivers calibrated on that data | Built, in review |
-| 3 | Articulated lorry model | Planned |
+| 3 | Articulated lorry model | In progress |
 | 4-5 | Multi-agent reinforcement learning and experiments | Planned |
 | 6 | Digital twin prototype driven by replayed data | Planned |
 
