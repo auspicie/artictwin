@@ -1,0 +1,23 @@
+# Pass marks for the simulation, locked on 25 December 2026 before the first simulation was run.
+# Do not change them after seeing results. The reasons are in docs/validation.md.
+seeds: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]  # results are averaged over these
+
+pass_marks:
+  flow_per_entry: {limit: 0.15, unit: relative}
+  upstream_speed_light: {limit: 0.15, unit: relative}
+  upstream_speed_long: {limit: 0.15, unit: relative}
+  ring_speed_light: {limit: 0.15, unit: relative}
+  ring_speed_long: {limit: 0.15, unit: relative}
+  critical_gap_light: {limit: 0.5, unit: seconds}
+  entry_time_light: {limit: 0.15, unit: relative}
+
+# Reported without a pass mark
+also_reported:
+  - entry_speed_light
+  - entry_speed_long
+  - critical_gap_long
+  - entry_time_long
+  - stopped_share_light
+  - headway_light
+  - follow_up_light
+  - accepted_gap_median_light
