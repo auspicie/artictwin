@@ -1,7 +1,5 @@
 """Measure driver behaviour with the same code for real and simulated vehicles."""
 
-from dataclasses import replace
-
 import numpy as np
 import pandas as pd
 
@@ -53,6 +51,5 @@ def real_behaviour(site_name: str, recordings: list[str]) -> dict[str, float]:
 
 
 def simulated_behaviour(tracks: pd.DataFrame, windows: pd.DataFrame, site: Roundabout) -> dict[str, float]:
-    # The simulated network is centred on the roundabout.
-    vehicles, passes = describe_site(tracks, replace(site, centre=(0.0, 0.0)))
+    vehicles, passes = describe_site(tracks, site.at_origin())
     return behaviour(vehicles, passes, float(windows["end_s"].sum()) / 3600)

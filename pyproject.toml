@@ -21,6 +21,7 @@ dependencies = [
 
 [project.scripts]
 artictwin-data = "artictwin.data.cli:main"
+artictwin-sim = "artictwin.sim.cli:main"
 
 [build-system]
 requires = ["hatchling"]

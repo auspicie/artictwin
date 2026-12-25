@@ -1,0 +1,18 @@
+# Calibrated driver settings. Made by: uv run artictwin-sim calibrate
+# Only the calibration recordings were used.
+near_mps: 8.748
+ring_mps: 8.081
+speed_spread: 0.148
+large_rigid_speed: 0.801
+articulated_speed: 0.721
+visibility_m: 25.0
+time_gap_light_s: 0.535
+time_gap_long_s: 0.805
+assertive_light: 0.711
+assertive_long: 0.493
+driver_spread: 0.213
+following_s: 1.296
+queue_gap_m: 2.32
+accel_light: 2.263
+accel_long: 0.84
+decel: 3.0

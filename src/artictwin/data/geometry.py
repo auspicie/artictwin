@@ -3,7 +3,7 @@
 import re
 import sqlite3
 from contextlib import closing
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 
 import numpy as np
 import pandas as pd
@@ -58,6 +58,10 @@ class Roundabout:
     lane_radius_m: float
     give_way_radius_m: float
     arms: tuple[Arm, ...]
+
+    def at_origin(self) -> "Roundabout":
+        """The same roundabout centred on (0, 0), which is how the simulation places it."""
+        return replace(self, centre=(0.0, 0.0))
 
 
 def wrap(degrees):

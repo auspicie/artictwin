@@ -1,4 +1,3 @@
-from dataclasses import replace
 from xml.etree import ElementTree as ET
 
 import numpy as np
@@ -13,7 +12,7 @@ from artictwin.sim.demand import position_along
 from artictwin.sim.network import lane_paths, write_network
 from artictwin.sim.simulate import Drivers, ring_edges
 
-IDENTICAL = Drivers(speed_spread=0, time_gap_spread=0)
+IDENTICAL = Drivers(speed_spread=0, driver_spread=0)
 
 
 @pytest.fixture(scope="module")
@@ -41,7 +40,7 @@ def run(site, monkeypatch):
         demand["sim_length_m"] = np.where(articulated, 16.5, 4.5)
         windows = pd.DataFrame({"end_s": [90.0], "offset_s": [0.0]}, index=["r1"])
         tracks, safety = sim.simulate("made-up", demand, windows, drivers, 1, folder)
-        vehicles, _ = describe_site(tracks, replace(site, centre=(0.0, 0.0)))
+        vehicles, _ = describe_site(tracks, site.at_origin())
         return vehicles.set_index("track_id"), safety, tracks
 
     return go
