@@ -1,0 +1,38 @@
+{
+  "calibration": {
+    "recordings": 40,
+    "hours": 5.35,
+    "vehicles_per_hour": 1000,
+    "tracks_by_group": {
+      "light": 5044,
+      "lorry_with_trailer": 171,
+      "large_rigid": 133,
+      "other": 49
+    },
+    "pedestrians_and_cyclists": 39
+  },
+  "test": {
+    "recordings": 17,
+    "hours": 2.37,
+    "vehicles_per_hour": 978,
+    "tracks_by_group": {
+      "light": 2187,
+      "lorry_with_trailer": 80,
+      "large_rigid": 53,
+      "other": 19
+    },
+    "pedestrians_and_cyclists": 14
+  },
+  "transfer": {
+    "recordings": 56,
+    "hours": 7.48,
+    "vehicles_per_hour": 1183,
+    "tracks_by_group": {
+      "light": 8366,
+      "lorry_with_trailer": 290,
+      "large_rigid": 200,
+      "other": 79
+    },
+    "pedestrians_and_cyclists": 68
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "rdb7": {
+    "geometry": {
+      "centre": [
+        673956.923332754,
+        5410629.447834307
+      ],
+      "lane_radius_m": 16.904562296110875,
+      "give_way_radius_m": 20.231695087479547,
+      "arms": [
+        {
+          "name": "E",
+          "entry_deg": 1.7748231220946493,
+          "merge_deg": 25.83648015969829,
+          "exit_deg": -28.163248807841875
+        },
+        {
+          "name": "N",
+          "entry_deg": 111.954905197784,
+          "merge_deg": 126.60253312088668,
+          "exit_deg": 76.37333808262399
+        },
+        {
+          "name": "W",
+          "entry_deg": 179.54344576104623,
+          "merge_deg": -161.60363562684353,
+          "exit_deg": 149.76360347423235
+        },
+        {
+          "name": "S",
+          "entry_deg": -71.23832220769391,
+          "merge_deg": -55.41965196661568,
+          "exit_deg": -98.84067513978606
+        }
+      ]
+    },
+    "vehicles": 7668,
+    "status": {
+      "complete": 7384,
+      "began_inside": 108,
+      "ended_inside": 105,
+      "incomplete": 69,
+      "bypass": 2
+    },
+    "complete_with_entry_and_exit_percent": 100.0,
+    "passes_in_front_of_entries": 7396
+  },
+  "rdb2": {
+    "geometry": {
+      "centre": [
+        618083.476235125,
+        5805734.0798374135
+      ],
+      "lane_radius_m": 17.031837439893224,
+      "give_way_radius_m": 20.175898313856,
+      "arms": [
+        {
+          "name": "NE",
+          "entry_deg": 52.54697989065744,
+          "merge_deg": 64.9319254354199,
+          "exit_deg": 21.765330673421747
+        },
+        {
+          "name": "NW",
+          "entry_deg": 134.60843424420784,
+          "merge_deg": 147.8994183609439,
+          "exit_deg": 101.34970592601314
+        },
+        {
+          "name": "SW",
+          "entry_deg": -125.13045627659776,
+          "merge_deg": -110.21599699576561,
+          "exit_deg": -154.96393764378234
+        },
+        {
+          "name": "SE",
+          "entry_deg": -48.367122551384256,
+          "merge_deg": -33.12410323878427,
+          "exit_deg": -79.63469152272978
+        }
+      ]
+    },
+    "vehicles": 8856,
+    "status": {
+      "complete": 6945,
+      "bypass": 1584,
+      "incomplete": 136,
+      "ended_inside": 96,
+      "began_inside": 95
+    },
+    "complete_with_entry_and_exit_percent": 100.0,
+    "passes_in_front_of_entries": 8372
+  }
+}

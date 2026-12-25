@@ -1,0 +1,7 @@
+# openDD v3, https://l3pilot.eu/data/opendd.html (CC BY-ND 4.0)
+# Checksums were recorded on first download, 24 December 2026. The publisher does not provide any.
+base_url: https://data.l3pilot.eu/OpenDD
+archives:
+  example_data: 06206df4a5b9fa41154a0754e66a07d1022d8e863d16ddf99cf99094a06147b2
+  rdb2: a9525919b0dae9545fb5da3ea7d469bbc8eb676727c75a8c46d9ffa8d6601376
+  rdb7: 843373cb7ad4e109b7823cf32a0cc6da7ef13d8c58b6ab60d7f5a71330db2197

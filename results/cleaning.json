@@ -1,0 +1,55 @@
+{
+  "rdb7": {
+    "tracks_loaded": 8138,
+    "trailer_records": 332,
+    "trailer_copies_removed": 332,
+    "genuine_trailers_kept": 0,
+    "towing_vehicles_by_label": {
+      "Heavy Vehicle": 243,
+      "Car": 40,
+      "Medium Vehicle": 31,
+      "Bus": 15
+    },
+    "duplicate_tracks_removed": [],
+    "tracks_kept": 7806,
+    "groups": {
+      "light": 7292,
+      "lorry_with_trailer": 258,
+      "large_rigid": 187,
+      "other": 69
+    },
+    "cab_only_lorries": 197,
+    "length_suspect_by_label": {
+      "Medium Vehicle": 3,
+      "Car": 2,
+      "Heavy Vehicle": 1
+    }
+  },
+  "rdb2": {
+    "tracks_loaded": 9370,
+    "trailer_records": 367,
+    "trailer_copies_removed": 367,
+    "genuine_trailers_kept": 0,
+    "towing_vehicles_by_label": {
+      "Heavy Vehicle": 275,
+      "Medium Vehicle": 31,
+      "Car": 27,
+      "Bus": 27
+    },
+    "duplicate_tracks_removed": [
+      "rdb2_178_37807"
+    ],
+    "tracks_kept": 9002,
+    "groups": {
+      "light": 8420,
+      "lorry_with_trailer": 302,
+      "large_rigid": 201,
+      "other": 79
+    },
+    "cab_only_lorries": 255,
+    "length_suspect_by_label": {
+      "Medium Vehicle": 4,
+      "Heavy Vehicle": 2
+    }
+  }
+}
