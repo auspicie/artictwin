@@ -116,7 +116,7 @@ class RingParallelEnv(ParallelEnv):
 
     def _own_rewards(self) -> dict[str, float]:
         own = {}
-        for agent in self.agents:
+        for i, agent in enumerate(self.agents):
             progress = (self.positions[i] - self.previous_positions[i]) % self.config.ring_length_m
             forward_gap, forward_speed = self._forward_gap(i)
             behind_gap, behind_speed = self._behind_gap(i)
@@ -164,7 +164,7 @@ class RingParallelEnv(ParallelEnv):
         self.step_count += 1
         own_after = self._own_rewards()
         combined = {}
-        for i, agent in enumerate(self.agents):
+        for agent in self.agents:
             own = own_after[agent]
             peers = [own_after[peer] for peer in self.agents if peer != agent]
             combined[agent] = svo_reward(own, peers, math.radians(self.config.svo_angle_deg))

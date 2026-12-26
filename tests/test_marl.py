@@ -119,6 +119,7 @@ def test_short_collection_and_training_report(tmp_path, monkeypatch):
 
     original = RESULTS
     monkeypatch.setattr("artictwin.marl.train.RESULTS", tmp_path)
+    monkeypatch.setattr("artictwin.marl.train.write_figures", lambda summary: None)
     summary = train(steps=200, seed=5)
 
     assert summary.steps == 200
