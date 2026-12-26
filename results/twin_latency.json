@@ -1,0 +1,11 @@
+﻿{
+  "kind": "replay-only",
+  "samples": 100,
+  "replay_error_ms": 29.69637000000087,
+  "replay_error_p95_ms": 16.683000000000447,
+  "frame_load_ms": 17.28804300277261,
+  "render_ms": 19.45408300118288,
+  "render_p95_ms": 33.6367349998909,
+  "target_replay_error_ms": 100.0,
+  "target_passed": true
+}

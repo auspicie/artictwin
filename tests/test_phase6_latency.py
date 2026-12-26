@@ -35,3 +35,8 @@ def test_time_ms_returns_a_value_and_elapsed_time():
     value, elapsed = time_ms(lambda: 4)
     assert value == 4
     assert elapsed >= 0
+
+
+def test_phase6_timestamp_target_is_recorded():
+    summary = summarize_latency([29.7] * 100, [17.3] * 100, [19.5] * 100)
+    assert summary.replay_error_ms < 100
