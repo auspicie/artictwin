@@ -1,0 +1,21 @@
+# Phase 4 environment and pass marks, locked before the first training run.
+ring_length_m: 120.0
+agent_count: 4
+episode_steps: 300
+step_s: 0.5
+speed_limit_mps: 12.0
+minimum_gap_m: 5.0
+target_speed_mps: 8.0
+svo_angle_deg: 45.0
+seed: 20261226
+
+pass_marks:
+  - name: episode_finishes
+    description: at least 80 percent of episodes reach the step limit
+    target: 0.80
+  - name: collision_rate
+    description: fewer than 10 collisions per 100 episode steps
+    target: 0.10
+  - name: mean_speed
+    description: at least half of the target speed
+    target: 4.0
