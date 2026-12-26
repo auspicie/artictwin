@@ -58,7 +58,7 @@ To answer it, the project will:
 | 1 | Clean real roundabout data and measure driver behaviour | Built, in review |
 | 2 | SUMO roundabout with drivers calibrated on that data | Built, in review |
 | 3 | Articulated lorry model | Built |
-| 4-5 | Multi-agent reinforcement learning and experiments | Built; experiments in progress |
+| 4-5 | Multi-agent reinforcement learning and experiments | Phase 4 proof of life; Phase 5 fixed-policy experiment |
 | 6 | Digital twin prototype driven by replayed data | Planned |
 
 ## Results so far
