@@ -111,3 +111,19 @@ def test_one_small_ppo_update_runs():
     )
     assert set(result) == {"policy_loss", "value_loss", "entropy"}
     assert all(np.isfinite(v) for v in result.values())
+
+
+def test_short_collection_and_training_report(tmp_path, monkeypatch):
+    from artictwin.data.paths import RESULTS
+    from artictwin.marl.train import train
+
+    original = RESULTS
+    monkeypatch.setattr("artictwin.marl.train.RESULTS", tmp_path)
+    summary = train(steps=200, seed=5)
+
+    assert summary.steps == 200
+    assert summary.seed == 5
+    assert summary.mean_speed_mps >= 0
+    assert (tmp_path / "marl.json").exists()
+
+    monkeypatch.setattr("artictwin.marl.train.RESULTS", original)

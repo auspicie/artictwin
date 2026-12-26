@@ -9,20 +9,25 @@ authors = [{ name = "Samsudeen Alabi Bankole" }]
 requires-python = ">=3.13"
 dependencies = [
     "eclipse-sumo==1.29.0",
+    "gymnasium>=1.4.0",
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
     "pandas>=3.1.2",
+    "pettingzoo>=1.28.0",
     "pillow>=13.0.0",
     "pyarrow>=27.0.0",
     "pyyaml>=6.0.5",
     "scipy>=1.18.1",
+    "stable-baselines3>=2.9.2",
     "sumo-data==1.29.0",
+    "torch>=2.16.0",
 ]
 
 [project.scripts]
 artictwin-data = "artictwin.data.cli:main"
 artictwin-sim = "artictwin.sim.cli:main"
 artictwin-vehicle = "artictwin.vehicle.cli:main"
+artictwin-marl = "artictwin.marl.cli:main"
 
 [build-system]
 requires = ["hatchling"]
