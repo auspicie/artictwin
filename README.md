@@ -58,7 +58,7 @@ To answer it, the project will:
 | 1 | Clean real roundabout data and measure driver behaviour | Built, in review |
 | 2 | SUMO roundabout with drivers calibrated on that data | Built, in review |
 | 3 | Articulated lorry model | Built |
-| 4-5 | Multi-agent reinforcement learning and experiments | Planned |
+| 4-5 | Multi-agent reinforcement learning and experiments | Proof of life |
 | 6 | Digital twin prototype driven by replayed data | Planned |
 
 ## Results so far
@@ -86,6 +86,22 @@ The second roundabout was simulated without retuning, and the match there is cle
 ![Real and simulated entry times](docs/figures/entry_times.png)
 
 The [data quality report](docs/data_quality.md) and [validation report](docs/validation.md) explain these results and how far each can be trusted.
+
+**A shared-policy training run is now available.** Four lorries act in a small circular ring, with a PyTorch actor-critic and a Social Value Orientation reward.
+
+The 2,000-step proof-of-life run had:
+
+- 61 episodes
+- 5.58 m/s mean speed
+- 63 collision events
+- no completed episodes
+
+This run does not show that the policy is ready; it shows that collection,
+PPO updates and reporting work. See the [MARL report](docs/marl.md).
+
+```shell
+uv run artictwin-marl train --steps 2000 --seed 20261226
+```
 
 **The tractor-semitrailer model is available.** It uses low-speed kinematic equations and can calculate a tractor radius, trailer lag and a swept-body envelope. It does not model tyre slip or certify a real vehicle.
 
@@ -151,6 +167,7 @@ This opens SUMO's own window. Press the green arrow to start.
 | `uv run artictwin-sim validate` | Tests the tuned drivers on all recordings, 10 times each | About 5 minutes |
 | `uv run artictwin-sim figures` | Draws the validation charts | Under 2 minutes |
 | `uv run artictwin-sim calibrate` | Tunes the drivers again and overwrites `configs/drivers.yaml` | About 30 minutes |
+| `uv run artictwin-marl train --steps 2000 --seed 20261226` | Runs a short shared-policy PPO batch | Under 1 minute |
 
 You do not need to calibrate: the tuned settings are already in the repository.
 
@@ -161,6 +178,7 @@ You do not need to calibrate: the tuned settings are already in the repository.
 | [`docs/data_quality.md`](docs/data_quality.md) | What the real data shows. Start here |
 | [`docs/validation.md`](docs/validation.md) | How well the simulation matches it |
 | [`docs/vehicle_model.md`](docs/vehicle_model.md) | Equations, assumptions and validation of the lorry model |
+| [`docs/marl.md`](docs/marl.md) | Shared-policy reinforcement learning, the run and its limits |
 | [`results/`](results) | Every measurement, as JSON |
 | [`docs/figures/`](docs/figures) | Charts |
 | `data/` | Downloaded and cleaned data. Stays on your computer and is ignored by git |
@@ -243,7 +261,7 @@ artictwin/
 │   ├── data/            Phase 1: the data pipeline
 │   ├── sim/             Phase 2: SUMO simulation
 │   ├── vehicle/         Phase 3: kinematic lorry and trailer model
-│   ├── marl/            Phases 4-5: reinforcement learning (empty for now)
+│   ├── marl/            Phase 4: PettingZoo environment and shared PPO
 │   ├── metrics/         Phase 5: safety and efficiency measures (empty for now)
 │   └── twin/            Phase 6: digital twin prototype (empty for now)
 ├── tests/               Automated tests
