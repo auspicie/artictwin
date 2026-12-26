@@ -58,7 +58,7 @@ To answer it, the project will:
 | 1 | Clean real roundabout data and measure driver behaviour | Built, in review |
 | 2 | SUMO roundabout with drivers calibrated on that data | Built, in review |
 | 3 | Articulated lorry model | Built |
-| 4-5 | Multi-agent reinforcement learning and experiments | Proof of life |
+| 4-5 | Multi-agent reinforcement learning and experiments | Built; experiments in progress |
 | 6 | Digital twin prototype driven by replayed data | Planned |
 
 ## Results so far
@@ -178,6 +178,8 @@ You do not need to calibrate: the tuned settings are already in the repository.
 | [`docs/data_quality.md`](docs/data_quality.md) | What the real data shows. Start here |
 | [`docs/validation.md`](docs/validation.md) | How well the simulation matches it |
 | [`docs/vehicle_model.md`](docs/vehicle_model.md) | Equations, assumptions and validation of the lorry model |
+| [`docs/marl.md`](docs/marl.md) | Shared-policy PPO proof-of-life run |
+| [`docs/experiments.md`](docs/experiments.md) | Five-seed fixed-policy experiment |
 | [`docs/marl.md`](docs/marl.md) | Shared-policy reinforcement learning, the run and its limits |
 | [`results/`](results) | Every measurement, as JSON |
 | [`docs/figures/`](docs/figures) | Charts |
