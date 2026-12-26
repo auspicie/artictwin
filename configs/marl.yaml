@@ -9,6 +9,9 @@ target_speed_mps: 8.0
 svo_angle_deg: 45.0
 seed: 20261226
 
+# Phase 5 experiment seeds. These are distinct from the Phase 4 training seed.
+experiment_seeds: [202701, 202702, 202703, 202704, 202705]
+
 pass_marks:
   - name: episode_finishes
     description: at least 80 percent of episodes reach the step limit
