@@ -1,0 +1,337 @@
+{
+  "seeds": [
+    202701,
+    202702,
+    202703,
+    202704,
+    202705
+  ],
+  "policies": {
+    "slow": {
+      "reward_mean": -117.4449,
+      "reward_95": [
+        -117.4449,
+        -117.4449
+      ],
+      "speed_mean": 0.085,
+      "speed_95": [
+        0.085,
+        0.085
+      ],
+      "collision_mean": 0.0,
+      "completed_fraction": 1.0
+    },
+    "maintain": {
+      "reward_mean": 93.5589,
+      "reward_95": [
+        93.5589,
+        93.5589
+      ],
+      "speed_mean": 4.8,
+      "speed_95": [
+        4.8,
+        4.8
+      ],
+      "collision_mean": 0.0,
+      "completed_fraction": 1.0
+    },
+    "target": {
+      "reward_mean": 240.6184,
+      "reward_95": [
+        240.6184,
+        240.6184
+      ],
+      "speed_mean": 8.2533,
+      "speed_95": [
+        8.2533,
+        8.2533
+      ],
+      "collision_mean": 0.0,
+      "completed_fraction": 1.0
+    },
+    "svo_0": {
+      "reward_mean": 240.6184,
+      "reward_95": [
+        240.6184,
+        240.6184
+      ],
+      "speed_mean": 8.2533,
+      "speed_95": [
+        8.2533,
+        8.2533
+      ],
+      "collision_mean": 0.0,
+      "completed_fraction": 1.0
+    },
+    "svo_45": {
+      "reward_mean": 240.6184,
+      "reward_95": [
+        240.6184,
+        240.6184
+      ],
+      "speed_mean": 8.2533,
+      "speed_95": [
+        8.2533,
+        8.2533
+      ],
+      "collision_mean": 0.0,
+      "completed_fraction": 1.0
+    },
+    "svo_90": {
+      "reward_mean": 240.6184,
+      "reward_95": [
+        240.6184,
+        240.6184
+      ],
+      "speed_mean": 8.2533,
+      "speed_95": [
+        8.2533,
+        8.2533
+      ],
+      "collision_mean": 0.0,
+      "completed_fraction": 1.0
+    }
+  },
+  "rows": [
+    {
+      "seed": 202701,
+      "policy": "slow",
+      "mean_reward": -117.4448937541184,
+      "mean_speed_mps": 0.085,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202702,
+      "policy": "slow",
+      "mean_reward": -117.4448937541184,
+      "mean_speed_mps": 0.085,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202703,
+      "policy": "slow",
+      "mean_reward": -117.4448937541184,
+      "mean_speed_mps": 0.085,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202704,
+      "policy": "slow",
+      "mean_reward": -117.4448937541184,
+      "mean_speed_mps": 0.085,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202705,
+      "policy": "slow",
+      "mean_reward": -117.4448937541184,
+      "mean_speed_mps": 0.085,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202701,
+      "policy": "maintain",
+      "mean_reward": 93.55890033651477,
+      "mean_speed_mps": 4.799999999999999,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202702,
+      "policy": "maintain",
+      "mean_reward": 93.55890033651477,
+      "mean_speed_mps": 4.799999999999999,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202703,
+      "policy": "maintain",
+      "mean_reward": 93.55890033651477,
+      "mean_speed_mps": 4.799999999999999,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202704,
+      "policy": "maintain",
+      "mean_reward": 93.55890033651477,
+      "mean_speed_mps": 4.799999999999999,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202705,
+      "policy": "maintain",
+      "mean_reward": 93.55890033651477,
+      "mean_speed_mps": 4.799999999999999,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202701,
+      "policy": "target",
+      "mean_reward": 240.6183750702192,
+      "mean_speed_mps": 8.253333333333334,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202702,
+      "policy": "target",
+      "mean_reward": 240.6183750702192,
+      "mean_speed_mps": 8.253333333333334,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202703,
+      "policy": "target",
+      "mean_reward": 240.6183750702192,
+      "mean_speed_mps": 8.253333333333334,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202704,
+      "policy": "target",
+      "mean_reward": 240.6183750702192,
+      "mean_speed_mps": 8.253333333333334,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202705,
+      "policy": "target",
+      "mean_reward": 240.6183750702192,
+      "mean_speed_mps": 8.253333333333334,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202701,
+      "policy": "svo_0",
+      "mean_reward": 240.6183750702192,
+      "mean_speed_mps": 8.253333333333334,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202702,
+      "policy": "svo_0",
+      "mean_reward": 240.6183750702192,
+      "mean_speed_mps": 8.253333333333334,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202703,
+      "policy": "svo_0",
+      "mean_reward": 240.6183750702192,
+      "mean_speed_mps": 8.253333333333334,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202704,
+      "policy": "svo_0",
+      "mean_reward": 240.6183750702192,
+      "mean_speed_mps": 8.253333333333334,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202705,
+      "policy": "svo_0",
+      "mean_reward": 240.6183750702192,
+      "mean_speed_mps": 8.253333333333334,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202701,
+      "policy": "svo_45",
+      "mean_reward": 240.6183750702192,
+      "mean_speed_mps": 8.253333333333334,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202702,
+      "policy": "svo_45",
+      "mean_reward": 240.6183750702192,
+      "mean_speed_mps": 8.253333333333334,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202703,
+      "policy": "svo_45",
+      "mean_reward": 240.6183750702192,
+      "mean_speed_mps": 8.253333333333334,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202704,
+      "policy": "svo_45",
+      "mean_reward": 240.6183750702192,
+      "mean_speed_mps": 8.253333333333334,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202705,
+      "policy": "svo_45",
+      "mean_reward": 240.6183750702192,
+      "mean_speed_mps": 8.253333333333334,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202701,
+      "policy": "svo_90",
+      "mean_reward": 240.6183750702192,
+      "mean_speed_mps": 8.253333333333334,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202702,
+      "policy": "svo_90",
+      "mean_reward": 240.6183750702192,
+      "mean_speed_mps": 8.253333333333334,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202703,
+      "policy": "svo_90",
+      "mean_reward": 240.6183750702192,
+      "mean_speed_mps": 8.253333333333334,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202704,
+      "policy": "svo_90",
+      "mean_reward": 240.6183750702192,
+      "mean_speed_mps": 8.253333333333334,
+      "collisions": 0,
+      "completed": true
+    },
+    {
+      "seed": 202705,
+      "policy": "svo_90",
+      "mean_reward": 240.6183750702192,
+      "mean_speed_mps": 8.253333333333334,
+      "collisions": 0,
+      "completed": true
+    }
+  ]
+}
