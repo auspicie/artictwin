@@ -6,6 +6,7 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
+from artictwin.twin.dashboard import snapshot
 from artictwin.twin.replay import (
     ReplayController,
     load_replay_config,
@@ -102,6 +103,7 @@ def run() -> None:
         replay_s = controller.timestamp()
     else:
         replay_s = float(timestamp)
+    dashboard = snapshot(frames, replay_s)
     time.sleep(0.01)
 
     metrics = replay_metrics(frames, replay_s)
@@ -110,6 +112,7 @@ def run() -> None:
         st.metric("Replay timestamp", f"{replay_s:.2f} s")
         st.metric("Vehicles in nearest frame", metrics["vehicle_count"])
         st.metric("Mean speed", f"{metrics['mean_speed_mps']:.2f} m/s")
+        st.metric("Mean gap", f"{dashboard.mean_gap_m:.2f} m")
         st.metric(
             "Frame timestamp error",
             f"{1000 * metrics['frame_timestamp_error_s']:.1f} ms",
