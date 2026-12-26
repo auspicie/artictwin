@@ -31,7 +31,7 @@ To answer it, the project will:
 3. add a model of how a lorry and its trailer move
 4. train several lorries together with reinforcement learning, varying how much each one values other drivers' outcomes
 
-**What works today:** step 1, the data pipeline. It downloads real traffic data, cleans it and measures driver behaviour. The simulation, lorry model and reinforcement learning are not built yet.
+**What works today:** steps 1 to 3. The project measures real driver behaviour, simulates it in SUMO with tuned drivers, and provides a planar tractor-semitrailer model. Reinforcement learning and the digital twin are not built yet.
 
 <details>
 <summary>Contents</summary>
@@ -56,9 +56,9 @@ To answer it, the project will:
 | Phase | What it adds | Status |
 |:-:|---|---|
 | 1 | Clean real roundabout data and measure driver behaviour | Built, in review |
-| 2 | SUMO roundabout with drivers calibrated on that data | Planned |
-| 3 | Articulated lorry model | Planned |
-| 4-5 | Multi-agent reinforcement learning and experiments | Planned |
+| 2 | SUMO roundabout with drivers calibrated on that data | Built, in review |
+| 3 | Articulated lorry model | Built |
+| 4-5 | Multi-agent reinforcement learning and experiments | Phase 4 proof of life; Phase 5 fixed-policy experiment |
 | 6 | Digital twin prototype driven by replayed data | Planned |
 
 ## Results so far
@@ -72,7 +72,45 @@ From 15 hours of traffic, with about 14,500 vehicles entering two real roundabou
 
 ![Gaps that drivers accepted and rejected, and the estimated critical gaps](docs/figures/gap_choices.png)
 
-The [data quality report](docs/data_quality.md) explains these results and how far each can be trusted.
+**The simulation matches traffic it has never seen.** It met every pass mark, all set before the first run:
+
+| Average miss | Limit | Unseen recordings | Second roundabout |
+|---|:-:|:-:|:-:|
+| Critical gap, cars | 0.5 s | 0.01 s | 0.07 s |
+| Entry time, cars | 15% | 0.2% | 12% |
+| Approach speed, cars | 15% | 0.2% | 12% |
+| Circulating speed, cars | 15% | 2% | 5% |
+
+The second roundabout was simulated without retuning, and the match there is clearly weaker.
+
+![Real and simulated entry times](docs/figures/entry_times.png)
+
+The [data quality report](docs/data_quality.md) and [validation report](docs/validation.md) explain these results and how far each can be trusted.
+
+**A shared-policy training run is now available.** Four lorries act in a small circular ring, with a PyTorch actor-critic and a Social Value Orientation reward.
+
+The 2,000-step proof-of-life run had:
+
+- 61 episodes
+- 5.58 m/s mean speed
+- 63 collision events
+- no completed episodes
+
+This run does not show that the policy is ready; it shows that collection,
+PPO updates and reporting work. See the [MARL report](docs/marl.md).
+
+```shell
+uv run artictwin-marl train --steps 2000 --seed 20261226
+```
+
+**The tractor-semitrailer model is available.** It uses low-speed kinematic equations and can calculate a tractor radius, trailer lag and a swept-body envelope. It does not model tyre slip or certify a real vehicle.
+
+```shell
+uv run artictwin-vehicle report --steering 20
+uv run artictwin-vehicle demo --steering 20 --output vehicle_demo.png
+```
+
+At 20 degrees of steering, the tractor rear-axle radius is about 10.44 m in the kinematic model. The semitrailer is not validated against openDD trailer positions.
 
 ## Getting started
 
@@ -82,10 +120,10 @@ The [data quality report](docs/data_quality.md) explains these results and how f
 |---|---|
 | [Git](https://git-scm.com/downloads) | To download the code |
 | [uv](https://docs.astral.sh/uv/getting-started/installation/) | Installs the right Python version and packages for you |
-| About 2 GB of free disk space | For the data and packages |
+| About 3 GB of free disk space | For the data and packages |
 | About 4 GB of free memory | For the full pipeline |
 
-You do not need a graphics card, SUMO or a data account for Phase 1.
+You do not need a graphics card or a data account. SUMO is installed for you by the next step.
 
 ### Install
 
@@ -105,7 +143,7 @@ All tests should pass. They use small made-up examples, so they do not need the 
 
 ## Usage
 
-### Run everything
+### Prepare the data
 
 ```shell
 uv run artictwin-data all
@@ -113,18 +151,43 @@ uv run artictwin-data all
 
 This downloads the data (about 0.3 GB), then runs every step. On a laptop with an Intel i5-1245U, the download took about 1.5 minutes and the rest about 1.5 minutes. Later runs reuse the download.
 
+### Run the simulation
+
+Prepare the data first, then watch one recording with the tuned drivers:
+
+```shell
+uv run artictwin-sim view
+```
+
+This opens SUMO's own window. Press the green arrow to start.
+
+| Command | What it does | Time on the same laptop |
+|---|---|---|
+| `uv run artictwin-sim view` | Shows one recording in the SUMO window | - |
+| `uv run artictwin-sim validate` | Tests the tuned drivers on all recordings, 10 times each | About 5 minutes |
+| `uv run artictwin-sim figures` | Draws the validation charts | Under 2 minutes |
+| `uv run artictwin-sim calibrate` | Tunes the drivers again and overwrites `configs/drivers.yaml` | About 30 minutes |
+| `uv run artictwin-marl train --steps 2000 --seed 20261226` | Runs a short shared-policy PPO batch | Under 1 minute |
+
+You do not need to calibrate: the tuned settings are already in the repository.
+
 ### Where to find the results
 
 | Location | Contents |
 |---|---|
-| [`docs/data_quality.md`](docs/data_quality.md) | The findings, explained. Start here |
+| [`docs/data_quality.md`](docs/data_quality.md) | What the real data shows. Start here |
+| [`docs/validation.md`](docs/validation.md) | How well the simulation matches it |
+| [`docs/vehicle_model.md`](docs/vehicle_model.md) | Equations, assumptions and validation of the lorry model |
+| [`docs/marl.md`](docs/marl.md) | Shared-policy PPO proof-of-life run |
+| [`docs/experiments.md`](docs/experiments.md) | Five-seed fixed-policy experiment |
+| [`docs/marl.md`](docs/marl.md) | Shared-policy reinforcement learning, the run and its limits |
 | [`results/`](results) | Every measurement, as JSON |
 | [`docs/figures/`](docs/figures) | Charts |
 | `data/` | Downloaded and cleaned data. Stays on your computer and is ignored by git |
 
 The results are already in the repository, so you can read them without running anything. Running the pipeline should reproduce the same JSON files.
 
-### Run one step
+### Run one data step
 
 ```shell
 uv run artictwin-data gaps
@@ -167,15 +230,18 @@ flowchart LR
     C --> D[Find entries,<br>exits and conflicts]
     D --> E[Flows, routes<br>and speeds]
     D --> F[Accepted and<br>rejected gaps]
-    E --> G[Phase 2:<br>SUMO calibration]
+    E --> G[Tune SUMO<br>drivers]
     F --> G
-    style G stroke-dasharray: 5 5
+    G --> H[Validate on<br>unseen traffic]
+    H --> I[Phase 3:<br>lorry model]
+    style I stroke-dasharray: 5 5
 ```
 
-Three choices help keep the results trustworthy:
+Four choices help keep the results trustworthy:
 
 - **Test data is locked away first.** Recordings were divided before any behaviour was measured, and the pipeline stops if the division changes.
-- **A second roundabout is held back.** It will show whether the simulation works somewhere it was not calibrated.
+- **Pass marks were set first.** They were committed before the first simulation was run.
+- **A second roundabout is held back.** It shows whether the simulation works somewhere it was not calibrated.
 - **Uncertainty is reported.** Critical gaps come with 95% intervals, and results from too few drivers are marked as not reliable.
 
 | Data group | Site | Recordings | Purpose |
@@ -190,14 +256,14 @@ The [measurement definitions](docs/measurements.md) describe each measurement an
 
 ```text
 artictwin/
-├── configs/             Data sources, sites and the locked data split
+├── configs/             Data sources, data split, pass marks and tuned drivers
 ├── docs/                Report, definitions and charts
 ├── results/             Measurements as JSON
 ├── src/artictwin/
 │   ├── data/            Phase 1: the data pipeline
-│   ├── sim/             Phase 2: SUMO simulation (empty for now)
-│   ├── vehicle/         Phase 3: lorry model (empty for now)
-│   ├── marl/            Phases 4-5: reinforcement learning (empty for now)
+│   ├── sim/             Phase 2: SUMO simulation
+│   ├── vehicle/         Phase 3: kinematic lorry and trailer model
+│   ├── marl/            Phase 4: PettingZoo environment and shared PPO
 │   ├── metrics/         Phase 5: safety and efficiency measures (empty for now)
 │   └── twin/            Phase 6: digital twin prototype (empty for now)
 ├── tests/               Automated tests
@@ -254,6 +320,7 @@ The download was damaged or the publisher changed the file. Run the command agai
 ## Limits
 
 - **No real trailer movement.** The data cannot show how trailers swing or cut in, so the lorry model will be checked against known geometry instead.
+- **No crash predictions.** SUMO's drivers are built to avoid crashes, so having none proves nothing.
 - **Few lorries.** Gap results for lorries with trailers are indicative only.
 - **German roads.** Traffic circulates anticlockwise, and UK drivers may behave differently.
 - **Research code.** It is not intended for controlling real vehicles.
@@ -270,7 +337,7 @@ The planned approach to considerate driving builds on Social Value Orientation, 
 
 ## Contributing
 
-This is a personal research project by [Samsudeen Alabi Bankole](https://github.com/auspicie). Questions, bug reports and suggestions are welcome: please [open an issue](https://github.com/auspicie/artictwin/issues).
+This is a personal research project by [Samsudeen Bankole](https://github.com/auspicie). Questions, bug reports and suggestions are welcome: please [open an issue](https://github.com/auspicie/artictwin/issues).
 
 ## Licence
 
