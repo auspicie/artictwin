@@ -31,7 +31,7 @@ To answer it, the project will:
 3. add a model of how a lorry and its trailer move
 4. train several lorries together with reinforcement learning, varying how much each one values other drivers' outcomes
 
-**What works today:** steps 1 to 3. The project measures real driver behaviour, simulates it in SUMO with tuned drivers, and provides a planar tractor-semitrailer model. Reinforcement learning and the digital twin are not built yet.
+**What works today:** steps 1, 2, 3 and 6. The project measures real driver behaviour, simulates it in SUMO with tuned drivers, provides a planar tractor-semitrailer model and offers a replay-only dashboard. Reinforcement-learning proof of life is also available, but the policy is not production-ready.
 
 <details>
 <summary>Contents</summary>
@@ -59,7 +59,7 @@ To answer it, the project will:
 | 2 | SUMO roundabout with drivers calibrated on that data | Built, in review |
 | 3 | Articulated lorry model | Built |
 | 4-5 | Multi-agent reinforcement learning and experiments | Phase 4 proof of life; Phase 5 fixed-policy experiment |
-| 6 | Digital twin prototype driven by replayed data | Planned |
+| 6 | Digital twin prototype driven by replayed data | Built, replay only |
 
 ## Results so far
 
@@ -168,6 +168,8 @@ This opens SUMO's own window. Press the green arrow to start.
 | `uv run artictwin-sim figures` | Draws the validation charts | Under 2 minutes |
 | `uv run artictwin-sim calibrate` | Tunes the drivers again and overwrites `configs/drivers.yaml` | About 30 minutes |
 | `uv run artictwin-marl train --steps 2000 --seed 20261226` | Runs a short shared-policy PPO batch | Under 1 minute |
+| `uv run artictwin-twin run` | Opens the replay-only Streamlit dashboard | - |
+| `uv run artictwin-twin run` | Starts the replay-only Streamlit dashboard | - |
 
 You do not need to calibrate: the tuned settings are already in the repository.
 
@@ -180,7 +182,9 @@ You do not need to calibrate: the tuned settings are already in the repository.
 | [`docs/vehicle_model.md`](docs/vehicle_model.md) | Equations, assumptions and validation of the lorry model |
 | [`docs/marl.md`](docs/marl.md) | Shared-policy PPO proof-of-life run |
 | [`docs/experiments.md`](docs/experiments.md) | Five-seed fixed-policy experiment |
+| [`docs/digital_twin.md`](docs/digital_twin.md) | Replay-only dashboard and latency |
 | [`docs/marl.md`](docs/marl.md) | Shared-policy reinforcement learning, the run and its limits |
+| [`docs/digital_twin.md`](docs/digital_twin.md) | Replay-only dashboard and its limits |
 | [`results/`](results) | Every measurement, as JSON |
 | [`docs/figures/`](docs/figures) | Charts |
 | `data/` | Downloaded and cleaned data. Stays on your computer and is ignored by git |

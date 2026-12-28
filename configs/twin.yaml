@@ -1,0 +1,7 @@
+# Phase 6 replay prototype. This is replay-only, never a live connection.
+site: rdb7
+recording: rdb7_445
+playback_speed: 1.0
+frame_skip: 1
+target_timestamp_error_ms: 100
+map_limit_m: 120

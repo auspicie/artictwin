@@ -39,23 +39,23 @@ too little gap and following too far behind.
 
 The `seed=20261226` run collected 2,000 environment steps.
 
-| Result | Value |
-|---|:-:|
-| Episodes | 61 |
-| Completed episodes | 0 |
-| Mean speed | 5.58 m/s |
-| Collision count | 63 |
-| Environment step collisions per 100 steps | 3.15 |
-| Mean reward | 55.33 |
+| Result                                    |  Value  |
+| ----------------------------------------- | :------: |
+| Episodes                                  |    61    |
+| Completed episodes                        |    0    |
+| Mean speed                                | 5.58 m/s |
+| Collision count                           |    63    |
+| Environment step collisions per 100 steps |   3.15   |
+| Mean reward                               |  55.33  |
 
 The run passes the speed and collision pass marks, but fails the episode
 completion pass mark:
 
-| Pass mark | Target | Run | Result |
-|---|:-:|:-:|---|
-| Episodes completed | at least 80% | 0% | Fail |
-| Step collisions | fewer than 10 per 100 steps | 3.15 | Pass |
-| Mean speed | at least 4 m/s | 5.58 m/s | Pass |
+| Pass mark          |           Target           |   Run   | Result |
+| ------------------ | :-------------------------: | :------: | ------ |
+| Episodes completed |        at least 80%        |    0%    | Fail   |
+| Step collisions    | fewer than 10 per 100 steps |   3.15   | Pass   |
+| Mean speed         |       at least 4 m/s       | 5.58 m/s | Pass   |
 
 This is a negative but useful result: a policy can produce steady speed and
 few collisions without completing an episode in the current environment.
